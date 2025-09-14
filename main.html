@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Гурток програмування</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="GurtCSS.css" />
+</head>
+<body>
+
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-white" href="#">Гурток</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="about.html">Про гурток</a></li>
+          <li class="nav-item"><a class="nav-link" href="news.html">Новини та події</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Проекти</a></li>
+          <li class="nav-item"><a class="nav-link" href="members.html">Учасники</a></li>
+          <li class="nav-item"><a class="nav-link" href="docs.html">Документація</a></li>
+          <li class="nav-item"><a class="nav-link" href="resources.html">Ресурси</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+<div id="mainCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Слайд 1"></button>
+    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1" aria-label="Слайд 2"></button>
+    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2" aria-label="Слайд 3"></button>
+  </div>
+
+
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="banner_photo_1.png" class="d-block w-100" alt="Банер 1">
+    </div>
+    <div class="carousel-item">
+      <img src="banner_photo_2.png" class="d-block w-100" alt="Банер 2">
+    </div>
+    <div class="carousel-item">
+      <img src="banner_photo_3.png" class="d-block w-100" alt="Банер 3">
+    </div>
+  </div>
+
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Попереднє</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Наступне</span>
+  </button>
+</div>
+
+
+
+  <header class="container mt-5">
+    <h1 class="fw-bold display-5">Гурток програмування</h1>
+    <p class="lead mt-3">Гурток для студентів, які прагнуть розвивати свої навички в програмуванні та роботі над проєктами. Наша місія — створювати середовище для навчання, обміну досвідом і професійного зростання.</p>
+  </header>
+
+
+  <section class="container my-5">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="p-3 shadow-sm rounded-3 bg-white">
+          <h5 class="fw-bold">Останні новини</h5>
+          <p class="text-muted small mb-1">22 квітня 2024</p>
+          <p>Майстер-клас з веб-розробки</p>
+          <p class="text-muted small mb-1">19 квітня 2024</p>
+          <p>Участь у хакатоні — Показати</p>
+          <p class="text-muted small mb-1">10 квітня 2024</p>
+          <p>Оголошені нові проєкти</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-3 shadow-sm rounded-3 bg-white">
+          <h5 class="fw-bold">Анонси майбутніх подій</h5>
+          <p class="text-muted small mb-1">23 квітня 2024</p>
+          <p>Зустріч учасників гуртка</p>
+          <p class="text-muted small mb-1">30 квітня 2024</p>
+          <p>Презентація проєктів</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-3 shadow-sm rounded-3 bg-white">
+          <h5 class="fw-bold">Короткий фотозвіт з недавніх заходів</h5>
+          <div class="row row-cols-2 g-2 mt-2">
+            <div class="col"><img src="assets/img/photo1.jpg" class="img-fluid rounded" /></div>
+            <div class="col"><img src="assets/img/photo2.jpg" class="img-fluid rounded" /></div>
+            <div class="col"><img src="assets/img/photo3.jpg" class="img-fluid rounded" /></div>
+            <div class="col"><img src="assets/img/photo4.jpg" class="img-fluid rounded" /></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="container mb-5">
+    <div class="row g-3">
+      <div class="col-6 col-md-4"><a href="about.html" class="block-link">Про гурток</a></div>
+      <div class="col-6 col-md-4"><a href="news.html" class="block-link">Новини та події</a></div>
+      <div class="col-6 col-md-4"><a href="projects.html" class="block-link">Проекти</a></div>
+      <div class="col-6 col-md-4"><a href="members.html" class="block-link">Учасники</a></div>
+      <div class="col-6 col-md-4"><a href="docs.html" class="block-link">Документація</a></div>
+      <div class="col-6 col-md-4"><a href="resources.html" class="block-link">Ресурси</a></div>
+      <div class="col-6 col-md-4"><a href="collaboration.html" class="block-link">Співпраця</a></div>
+    </div>
+  </section>
+
+
+  <section class="bg-dark text-white py-4">
+    <div class="container d-flex justify-content-between align-items-center">
+      <h4 class="fw-bold">Контакти</h4>
+      <button class="btn btn-primary" onclick="alert('Форма зворотного звʼязку буде тут')">Надішліть нам повідомлення</button>
+    </div>
+  </section>
+
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    <div class="container">
+      <p class="mb-0">© 2025 Гурток програмування. Усі права захищено.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="GurtJS.js"></script>
+</body>
+</html>
